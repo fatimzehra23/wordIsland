@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/VowelIsland.unity
+    guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/Scenes/IslandsScene.unity
+    guid: ecae1e4191eed1144a08776ab933896b
+  - enabled: 1
+    path: Assets/Scenes/TrophyMuseum.unity
+    guid: 1d7dd5e2c07a6c74aa5aaffcdc057e8c
+  - enabled: 1
+    path: Assets/Scenes/none.unity
+    guid: 7f5abbeff36e4554499737780114036f
+  - enabled: 1
+    path: Assets/Scenes/BlendIsland.unity
+    guid: ca7c2d6fce0e40945a5e5a5220c13134
+  - enabled: 1
+    path: Assets/Scenes/ConsonantIsland 1.unity
+    guid: b6d0dccd7becd0f4abc5f11ad5936973
+  - enabled: 1
+    path: Assets/Scenes/ShopScene.unity
+    guid: e1695dff1f2bf2d42b3d71a3d8a4b824
+  - enabled: 1
+    path: Assets/Scenes/Menu.unity
+    guid: 312e52b8ede1ab44aacf5441995b1910
+  - enabled: 1
+    path: Assets/Scenes/SyllabIsland.unity
+    guid: 1ca29837770e8df4f91dcff83269627f
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+  m_UseUCBPForAssetBundles: 0
